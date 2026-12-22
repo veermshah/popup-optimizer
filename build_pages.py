@@ -15,6 +15,7 @@ html=html[:start]+'''function update(e){
  }catch(error){$('error').textContent=error.message}
 }
 $('controls').addEventListener('submit',update);
+$('controls').addEventListener('change',()=>{if($('controls').checkValidity())update()});
 update();
 '''+html[end:]
 html=html.replace('<title>', '<link rel="icon" href="data:,"><title>', 1)

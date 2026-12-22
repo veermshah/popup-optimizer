@@ -1,5 +1,9 @@
 # Pop-Up Optimizer
 
+[![Pop-Up Optimizer demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 20-second demo](media/demo.mp4)
+
 **Hosted demo:** https://veermshah.github.io/popup-optimizer/
 
 The hosted site is published from the account’s existing GitHub Pages deployment. It computes placements in your browser over synthetic data. The `docs/` folder can also be published from this standalone repository or a fork.
